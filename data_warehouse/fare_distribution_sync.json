@@ -132,5 +132,9 @@
   "domestic_2026-10": {
     "sha256": "682dd1afaaec2cb8b30acdcb5afb7f1adff600528bf5dbb7a498661b02c25420",
     "priced_seats": 2650511
+  },
+  "domestic_2026-11": {
+    "sha256": "62019348d768427116ad9fa916bec1cfc085773fe7d3f395f1f339e617ee72bd",
+    "priced_seats": 3622557
   }
 }

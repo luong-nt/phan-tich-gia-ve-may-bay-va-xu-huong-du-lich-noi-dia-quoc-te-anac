@@ -1,6 +1,6 @@
 {
-  "last_success_utc": "2026-11-19 14:35:52",
-  "period": "2024-01 đến 2026-10",
+  "last_success_utc": "2026-12-19 10:55:30",
+  "period": "2024-01 đến 2026-11",
   "months": {
     "domestic_2025-01": {
       "month": "2025-01",
@@ -331,10 +331,20 @@
       "rows": 913638,
       "sha256": "682dd1afaaec2cb8b30acdcb5afb7f1adff600528bf5dbb7a498661b02c25420",
       "url": "https://sas.anac.gov.br/sas/tarifadomestica/2026/202610.csv"
+    },
+    "domestic_2026-11": {
+      "month": "2026-11",
+      "market": "domestic",
+      "seats": 3622557.0,
+      "fare_weight": 2517263824.55,
+      "fare_seats": 3622557.0,
+      "rows": 884435,
+      "sha256": "62019348d768427116ad9fa916bec1cfc085773fe7d3f395f1f339e617ee72bd",
+      "url": "https://sas.anac.gov.br/sas/tarifadomestica/2026/202611.csv"
     }
   },
   "newly_processed": [
-    "domestic_2026-10"
+    "domestic_2026-11"
   ],
   "warnings": [],
   "year_coverage": [
